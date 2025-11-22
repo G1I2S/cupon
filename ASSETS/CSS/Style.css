@@ -1,0 +1,13 @@
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #F8F9FA;
+      color: #212529;
+    }
+    .card-text {
+      color: #707070;
+    }
+    footer {
+      font-size: 0.9rem;
+    }
+
