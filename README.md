@@ -8,7 +8,7 @@ Una plataforma web moderna y responsive que muestra ofertas y cupones de descuen
 
 ## 🌐 Demo en Vivo
 
-**🔗 [Ver sitio web](https://g1i2s.github.io/coupon/)**
+**🔗 [Ver sitio web](https://g1i2s.github.io/cupon/)**
 
 ## 📋 Tabla de Contenidos
 
@@ -80,8 +80,8 @@ Una plataforma web moderna y responsive que muestra ofertas y cupones de descuen
 ### Opción 1: Clonar el repositorio
 
 ```bash
-git clone https://github.com/G1I2S/coupon.git
-cd coupon
+git clone https://github.com/G1I2S/cupon.git
+cd cupon
 ```
 
 ### Opción 2: Descargar ZIP
