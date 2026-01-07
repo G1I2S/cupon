@@ -6,6 +6,10 @@ Una plataforma web moderna y responsive que muestra ofertas y cupones de descuen
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5.3.2-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
+## 🌐 Demo en Vivo
+
+**🔗 [Ver sitio web](https://g1i2s.github.io/coupon/)**
+
 ## 📋 Tabla de Contenidos
 
 - [Descripción](#-descripción)
@@ -76,8 +80,8 @@ Una plataforma web moderna y responsive que muestra ofertas y cupones de descuen
 ### Opción 1: Clonar el repositorio
 
 ```bash
-git clone <url-del-repositorio>
-cd CUPON
+git clone https://github.com/G1I2S/coupon.git
+cd coupon
 ```
 
 ### Opción 2: Descargar ZIP
